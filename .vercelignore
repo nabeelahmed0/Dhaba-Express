@@ -1,0 +1,8 @@
+tests/
+.venv/
+.env
+app.log
+dhaba.log
+*.db
+.pytest_cache/
+__pycache__/
